@@ -1,0 +1,11 @@
+Raspberry Pi
+
+Pasta: ~/Desktop/raspberry_pi
+
+Cole um comando por vez:
+
+cd ~/Desktop/raspberry_pi
+chmod +x install_pi.sh
+./install_pi.sh
+source venv/bin/activate
+python main.py

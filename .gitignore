@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+**/outputs/auditoria/clips/*
+**/outputs/auditoria/graficos/*
+!**/outputs/auditoria/clips/.gitkeep
+!**/outputs/auditoria/graficos/.gitkeep
+**/outputs/auditoria/metricas_tempo_real.csv
+**/outputs/auditoria/relatorio_auditoria.md
+**/outputs/auditoria/log_sessao.txt
